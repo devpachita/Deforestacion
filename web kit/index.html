@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detector de Deforestación</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Título -->
+    <h1>🌳 Área a Evaluar</h1>
+
+    <!-- Grid principal -->
+    <div class="grid">
+
+      <!-- ===================== -->
+      <!-- 📥 UPLOAD -->
+      <!-- ===================== -->
+      <div class="card upload" id="dropZone">
+        <p>Arrastra o haz clic para subir una imagen</p>
+        <input type="file" id="fileInput" accept="image/*" hidden>
+      </div>
+
+      <!-- ===================== -->
+      <!-- 📊 PANEL DERECHO -->
+      <!-- ===================== -->
+      <div class="right-panel">
+
+        <!-- 📄 Metadata -->
+        <div class="card metadata">
+          <h3>Metadatos</h3>
+          <div id="metadataContent">
+            <p>Esperando análisis...</p>
+          </div>
+        </div>
+
+        <!-- 📈 Resultado -->
+        <div class="card result">
+          <h3>Resultado</h3>
+          <p id="resultText">Sin análisis</p>
+          <span id="percentage">--%</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ===================== -->
+    <!-- 🔘 BOTONES -->
+    <!-- ===================== -->
+    <div class="buttons">
+      <button id="resetBtn">Nuevo Análisis</button>
+      <button class="secondary" id="reanalyzeBtn">Reanalizar</button>
+    </div>
+
+  </div>
+
+  <!-- ===================== -->
+  <!-- ⚡ SCRIPT -->
+  <!-- ===================== -->
+  <script src="script.js"></script>
+
+</body>
+</html>
